@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-09",
   "source": "Zero Day Initiative (published advisories)",
-  "count": 86,
+  "count": 87,
   "count_with_files": 44,
   "map": {
     "CVE-2024-49082": {
@@ -605,8 +605,8 @@
       "files": []
     },
     "CVE-2026-121680": {
-      "id": "ZDI-26-1109",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1109/",
+      "id": "ZDI-26-1221",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1221/",
       "component": "EMF File Parsing NTLM Response",
       "files": []
     },
@@ -617,6 +617,12 @@
       "files": [
         "win32kfull.sys"
       ]
+    },
+    "CVE-2026-135317": {
+      "id": "ZDI-26-1222",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1222/",
+      "component": "Remote Desktop Connection Client Uninitialized Memory",
+      "files": []
     }
   }
 }
