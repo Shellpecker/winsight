@@ -5,30 +5,30 @@
     <link>https://shellpecker.github.io/winsight/</link>
     <description>Recent Microsoft Windows CVEs with affected modules and patch-diff binaries, refreshed weekly from MSRC.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:59:20 GMT</lastBuildDate>
-    <item>
-      <title>CVE-2026-122215 — Windows Cryptographic Services Remote Code Execution Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215</link>
-      <guid isPermaLink="false">CVE-2026-122215</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>CVSS 8.2 · RCE
-Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
-KB: KB5133464, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659, KB5143439</description>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 19:24:12 GMT</lastBuildDate>
     <item>
       <title>CVE-2026-103566 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-103566</link>
       <guid isPermaLink="false">CVE-2026-103566</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.2 · EOP
 Affected: Windows 11 24H2, Windows 11 25H2, Windows 11 26H1, Windows 11 26H2, Windows 11 version 26H1, Windows Server 2025
 KB: KB5134633, KB5134635, KB5135564, KB5135566, KB5135659</description>
     </item>
     <item>
+      <title>CVE-2026-105519 — Microsoft Internet Information Services Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105519</link>
+      <guid isPermaLink="false">CVE-2026-105519</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CVSS 8.1 · RCE · Exploited · Publicly disclosed
+Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
+KB: KB5143578, KB5143579, KB5143580, KB5143581, KB5143582, KB5143583, KB5143584, KB5143587, KB5143588</description>
+    </item>
+    <item>
       <title>CVE-2026-105550 — Windows Maps Information Disclosure Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105550</link>
       <guid isPermaLink="false">CVE-2026-105550</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 4.7 · INFO
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 23H2, Windows 11 24H2
 KB: KB5131077, KB5131080, KB5131085, KB5131087, KB5131090, KB5131096, KB5131291, KB5132043, KB5132059, KB5132061</description>
@@ -37,7 +37,7 @@ KB: KB5131077, KB5131080, KB5131085, KB5131087, KB5131090, KB5131096, KB5131291,
       <title>CVE-2026-105555 — Windows Maps Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105555</link>
       <guid isPermaLink="false">CVE-2026-105555</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.0 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 23H2, Windows 11 24H2
 KB: KB5131077, KB5131080, KB5131085, KB5131087, KB5131090, KB5131096, KB5131291, KB5132043, KB5132059, KB5132061</description>
@@ -46,7 +46,7 @@ KB: KB5131077, KB5131080, KB5131085, KB5131087, KB5131090, KB5131096, KB5131291,
       <title>CVE-2026-105576 — Windows CNG Key Isolation Service Information Disclosure Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105576</link>
       <guid isPermaLink="false">CVE-2026-105576</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 4.7 · INFO
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -55,7 +55,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-109458 — Windows Parental Controls Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109458</link>
       <guid isPermaLink="false">CVE-2026-109458</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.0 · EOP
 Affected: Windows 11 24H2, Windows 11 25H2, Windows 11 26H1, Windows 11 26H2, Windows 11 version 26H1
 KB: KB5135564, KB5135566, KB5135659</description>
@@ -64,7 +64,7 @@ KB: KB5135564, KB5135566, KB5135659</description>
       <title>CVE-2026-116709 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116709</link>
       <guid isPermaLink="false">CVE-2026-116709</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2, Windows 11 26H1
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566, KB5135659</description>
@@ -73,7 +73,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566,
       <title>CVE-2026-116711 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116711</link>
       <guid isPermaLink="false">CVE-2026-116711</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.2 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -82,7 +82,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-116713 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116713</link>
       <guid isPermaLink="false">CVE-2026-116713</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.2 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -91,7 +91,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-118121 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118121</link>
       <guid isPermaLink="false">CVE-2026-118121</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -100,7 +100,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-118281 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118281</link>
       <guid isPermaLink="false">CVE-2026-118281</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.2 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 23H2, Windows 11 24H2
 KB: KB5131087, KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -109,7 +109,7 @@ KB: KB5131087, KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786,
       <title>CVE-2026-118284 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118284</link>
       <guid isPermaLink="false">CVE-2026-118284</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -118,7 +118,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-119915 — Windows Input System Information Disclosure Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119915</link>
       <guid isPermaLink="false">CVE-2026-119915</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 5.5 · INFO
 Affected: Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2, Windows 11 26H1
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566, KB5135659</description>
@@ -127,7 +127,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566,
       <title>CVE-2026-119926 — Windows Kerberos Denial of Service Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119926</link>
       <guid isPermaLink="false">CVE-2026-119926</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 6.5 · DOS
 Affected: Windows 11 24H2, Windows 11 25H2, Windows 11 26H1, Windows 11 26H2, Windows 11 version 26H1, Windows Server 2025
 KB: KB5131077, KB5131080, KB5132043, KB5132059, KB5132061</description>
@@ -136,16 +136,25 @@ KB: KB5131077, KB5131080, KB5132043, KB5132059, KB5132061</description>
       <title>CVE-2026-119973 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119973</link>
       <guid isPermaLink="false">CVE-2026-119973</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.2 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
     </item>
     <item>
+      <title>CVE-2026-122184 — Desktop Window Manager Elevation of Privilege Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122184</link>
+      <guid isPermaLink="false">CVE-2026-122184</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CVSS 7.8 · EOP
+Affected: Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 23H2, Windows 11 24H2, Windows 11 25H2
+KB: KB5131077, KB5131080, KB5131085, KB5131087, KB5131090, KB5131096, KB5132043, KB5132059, KB5132061</description>
+    </item>
+    <item>
       <title>CVE-2026-122199 — Windows Routing and Remote Access Service (RRAS) Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122199</link>
       <guid isPermaLink="false">CVE-2026-122199</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.1 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -154,7 +163,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122200 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122200</link>
       <guid isPermaLink="false">CVE-2026-122200</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -163,7 +172,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122201 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122201</link>
       <guid isPermaLink="false">CVE-2026-122201</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.8 · EOP
 Affected: Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2, Windows 11 26H1
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566, KB5135659</description>
@@ -172,7 +181,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566,
       <title>CVE-2026-122202 — Windows Local Security Authority (LSA) Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122202</link>
       <guid isPermaLink="false">CVE-2026-122202</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -181,7 +190,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122203 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122203</link>
       <guid isPermaLink="false">CVE-2026-122203</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -190,7 +199,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122205 — Microsoft Windows Codecs Library Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122205</link>
       <guid isPermaLink="false">CVE-2026-122205</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.8 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -199,7 +208,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122206 — Windows DNS Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122206</link>
       <guid isPermaLink="false">CVE-2026-122206</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.1 · RCE
 Affected: Windows Server 2016, Windows Server 2019, Windows Server 2022, Windows Server 2025
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134786</description>
@@ -208,7 +217,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134786</description>
       <title>CVE-2026-122207 — Windows DNS Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122207</link>
       <guid isPermaLink="false">CVE-2026-122207</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.1 · RCE
 Affected: Windows Server 2025
 KB: KB5134633, KB5134635</description>
@@ -217,7 +226,7 @@ KB: KB5134633, KB5134635</description>
       <title>CVE-2026-122208 — Windows App Client for Windows Desktop Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122208</link>
       <guid isPermaLink="false">CVE-2026-122208</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.8 · RCE
 Affected: Windows 11 26H1, Windows 11 version 26H1
 KB: KB5135564</description>
@@ -226,7 +235,7 @@ KB: KB5135564</description>
       <title>CVE-2026-122209 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122209</link>
       <guid isPermaLink="false">CVE-2026-122209</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2, Windows 11 26H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135566, KB5135659</description>
@@ -235,7 +244,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135566, KB5135659<
       <title>CVE-2026-122212 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122212</link>
       <guid isPermaLink="false">CVE-2026-122212</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2, Windows 11 26H1
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566, KB5135659</description>
@@ -244,7 +253,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566,
       <title>CVE-2026-122213 — Windows App Client for Windows Desktop Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122213</link>
       <guid isPermaLink="false">CVE-2026-122213</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -253,16 +262,25 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122214 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122214</link>
       <guid isPermaLink="false">CVE-2026-122214</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
     </item>
     <item>
+      <title>CVE-2026-122215 — Windows Cryptographic Services Remote Code Execution Vulnerability</title>
+      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122215</link>
+      <guid isPermaLink="false">CVE-2026-122215</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <description>CVSS 8.2 · RCE
+Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
+KB: KB5133464, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659, KB5143439</description>
+    </item>
+    <item>
       <title>CVE-2026-122216 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122216</link>
       <guid isPermaLink="false">CVE-2026-122216</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · EOP
 Affected: Windows 11 24H2, Windows 11 25H2, Windows 11 26H1, Windows 11 26H2, Windows 11 version 26H1, Windows Server 2025
 KB: KB5134633, KB5134635, KB5135564, KB5135566, KB5135659</description>
@@ -271,7 +289,7 @@ KB: KB5134633, KB5134635, KB5135564, KB5135566, KB5135659</description>
       <title>CVE-2026-122217 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122217</link>
       <guid isPermaLink="false">CVE-2026-122217</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.1 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -280,7 +298,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122218 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122218</link>
       <guid isPermaLink="false">CVE-2026-122218</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -289,7 +307,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122219 — Windows GDI+ Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122219</link>
       <guid isPermaLink="false">CVE-2026-122219</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -298,7 +316,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122272 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122272</link>
       <guid isPermaLink="false">CVE-2026-122272</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.0 · RCE
 Affected: Windows 11 24H2, Windows 11 25H2, Windows 11 26H1, Windows 11 26H2, Windows 11 version 26H1, Windows Server 2025
 KB: KB5134633, KB5134635, KB5135564, KB5135566, KB5135659</description>
@@ -307,7 +325,7 @@ KB: KB5134633, KB5134635, KB5135564, KB5135566, KB5135659</description>
       <title>CVE-2026-122273 — Windows App Client for Windows Desktop Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122273</link>
       <guid isPermaLink="false">CVE-2026-122273</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -316,7 +334,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122275 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122275</link>
       <guid isPermaLink="false">CVE-2026-122275</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.1 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -325,7 +343,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122277 — Windows Hyper-V Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122277</link>
       <guid isPermaLink="false">CVE-2026-122277</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.1 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -334,7 +352,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122278 — Windows Hyper-V Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122278</link>
       <guid isPermaLink="false">CVE-2026-122278</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · EOP
 Affected: Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2, Windows 11 26H1
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566, KB5135659</description>
@@ -343,7 +361,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566,
       <title>CVE-2026-122280 — Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122280</link>
       <guid isPermaLink="false">CVE-2026-122280</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.8 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -352,7 +370,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122281 — Windows USB Driver Information Disclosure Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122281</link>
       <guid isPermaLink="false">CVE-2026-122281</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 4.3 · INFO
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -361,7 +379,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122283 — Windows DNS Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122283</link>
       <guid isPermaLink="false">CVE-2026-122283</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.1 · EOP
 Affected: Windows Server 2016, Windows Server 2019, Windows Server 2022, Windows Server 2025
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134786</description>
@@ -370,7 +388,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134786</description>
       <title>CVE-2026-122284 — Windows Update Stack Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122284</link>
       <guid isPermaLink="false">CVE-2026-122284</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.8 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -379,7 +397,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122285 — Windows USB Driver Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122285</link>
       <guid isPermaLink="false">CVE-2026-122285</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 6.8 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -388,7 +406,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122287 — Windows Internet Key Exchange (IKE) Extension Denial of Service Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122287</link>
       <guid isPermaLink="false">CVE-2026-122287</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 5.3 · DOS
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -397,7 +415,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122289 — Windows IKE Extension Information Disclosure Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122289</link>
       <guid isPermaLink="false">CVE-2026-122289</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 5.9 · INFO
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -406,7 +424,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122293 — Windows TCP/IP Denial of Service Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122293</link>
       <guid isPermaLink="false">CVE-2026-122293</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 5.3 · DOS
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -415,7 +433,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122294 — Windows Encrypting File System (EFS) Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122294</link>
       <guid isPermaLink="false">CVE-2026-122294</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.0 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -424,7 +442,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122295 — Windows Management Instrumentation Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122295</link>
       <guid isPermaLink="false">CVE-2026-122295</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.8 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -433,7 +451,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122478 — Microsoft Graphics Component Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122478</link>
       <guid isPermaLink="false">CVE-2026-122478</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.0 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -442,7 +460,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122479 — Windows Push Notification Core Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122479</link>
       <guid isPermaLink="false">CVE-2026-122479</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.0 · EOP
 Affected: Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2, Windows 11 26H1
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566, KB5135659</description>
@@ -451,7 +469,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566,
       <title>CVE-2026-122480 — Windows Connected Devices Platform Service Information Disclosure Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122480</link>
       <guid isPermaLink="false">CVE-2026-122480</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 5.5 · INFO
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -460,7 +478,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122481 — Microsoft Trace Data Helper Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122481</link>
       <guid isPermaLink="false">CVE-2026-122481</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.8 · RCE
 Affected: Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2, Windows 11 26H1
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566, KB5135659</description>
@@ -469,7 +487,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566,
       <title>CVE-2026-122487 — Windows CD-ROM Driver Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122487</link>
       <guid isPermaLink="false">CVE-2026-122487</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.0 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -478,7 +496,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122488 — Microsoft Graphics Component Information Disclosure Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122488</link>
       <guid isPermaLink="false">CVE-2026-122488</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 5.5 · INFO
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -487,7 +505,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122490 — Windows Filtering Platform (WFP) Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122490</link>
       <guid isPermaLink="false">CVE-2026-122490</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.0 · EOP
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -496,7 +514,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122492 — Microsoft Graphics Component Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122492</link>
       <guid isPermaLink="false">CVE-2026-122492</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.5 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
@@ -505,7 +523,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564,
       <title>CVE-2026-122497 — Microsoft Bluetooth Driver Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122497</link>
       <guid isPermaLink="false">CVE-2026-122497</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.0 · EOP
 Affected: Windows 11 24H2, Windows 11 25H2, Windows 11 26H1, Windows 11 26H2, Windows 11 version 26H1, Windows Server 2022
 KB: KB5133464, KB5134633, KB5134635, KB5135564, KB5135566, KB5135659</description>
@@ -514,7 +532,7 @@ KB: KB5133464, KB5134633, KB5134635, KB5135564, KB5135566, KB5135659</descriptio
       <title>CVE-2026-122499 — Windows Bluetooth Port Driver Elevation of Privilege Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122499</link>
       <guid isPermaLink="false">CVE-2026-122499</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 7.0 · EOP
 Affected: Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2, Windows 11 26H1, Windows 11 26H2
 KB: KB5133464, KB5134633, KB5134635, KB5134642, KB5135564, KB5135566, KB5135659</description>
@@ -523,28 +541,10 @@ KB: KB5133464, KB5134633, KB5134635, KB5134642, KB5135564, KB5135566, KB5135659<
       <title>CVE-2026-122505 — Windows EAP-TTLS Remote Code Execution Vulnerability</title>
       <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505</link>
       <guid isPermaLink="false">CVE-2026-122505</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <description>CVSS 8.8 · RCE
 Affected: Windows 10 1607, Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2
 KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5134786, KB5135564, KB5135566, KB5135659</description>
-    </item>
-    <item>
-      <title>CVE-2026-122506 — Windows Mobile Device Management Elevation of Privilege Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122506</link>
-      <guid isPermaLink="false">CVE-2026-122506</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>CVSS 7.0 · EOP
-Affected: Windows 10 1809, Windows 10 21H2, Windows 10 22H2, Windows 11 24H2, Windows 11 25H2, Windows 11 26H1
-KB: KB5133464, KB5134633, KB5134635, KB5134640, KB5134642, KB5135564, KB5135566, KB5135659</description>
-    </item>
-    <item>
-      <title>CVE-2026-122507 — HTTP.sys Denial of Service Vulnerability</title>
-      <link>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122507</link>
-      <guid isPermaLink="false">CVE-2026-122507</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <description>CVSS 5.9 · DOS
-Affected: Windows 11 24H2, Windows 11 25H2, Windows 11 26H1, Windows 11 26H2, Windows 11 version 26H1, Windows Server 2022
-KB: KB5133464, KB5134633, KB5134635, KB5135564, KB5135566, KB5135659</description>
     </item>
   </channel>
 </rss>
